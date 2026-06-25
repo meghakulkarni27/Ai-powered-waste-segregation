@@ -1,50 +1,106 @@
-# WasteTrack YOLO Flask
+# AI-Powered Smart Waste Segregation System
 
-This is a simple waste classification project that utilizes the YOLO (You Only Look Once) object detection algorithm to classify waste items as organic or inorganic. The project is implemented in Python using the Flask web framework.
 
-## 📷 Screenshot
-![Web Interface](static/ss/yolo_home.png)
-![Result](static/ss/yolo_result.png)
+The AI-Powered Smart Waste Segregation System is a web application that classifies waste into Organic and Inorganic categories using Artificial Intelligence. The application uses the YOLOv5 object detection model and provides an instant prediction with a disposal recommendation.
 
-## ✨ Prerequisites
+---
 
-- Python 3.x
-- Flask
-- Ultralytics
-- Pillow
-- PyTorch
+# Features
 
-## 🤖 Installation
+* Upload a waste image
+* AI-based waste detection
+* Organic/Inorganic classification
+* Confidence score display
+* Disposal recommendation
+* User-friendly web interface
 
-1. Clone the repository:
-   ```shell
-   git clone https://github.com/bimarakajati/WasteTrack-YOLO-API.git
-   ```
+---
 
-2. Install the required dependencies:
-    ```shell
-    pip install -r requirements.txt
-    ```
+## Technologies Used
 
-## 💁‍ Usage
+* Python
+* Flask
+* YOLOv5
+* PyTorch
+* OpenCV
+* HTML
+* CSS
+* Bootstrap
 
-1. Run the Flask app:
-   ```shell
-   python main.py
-   ```
-2. Open your web browser and navigate to http://localhost:5000 to access the waste classification application.
-3. On the web interface, click the "Choose File" button to upload an image of a waste item.
-4. Click the "Upload" button to initiate waste classification.
-5. Wait for the classification results to be displayed. The application will identify the waste item in the image and classify it as organic or inorganic.
+---
 
-## ✨ Author
+## Project Structure
 
-|         Name         |      NIM       |  Job Desk  |
-| -------------------- | -------------- |------------|
-| Rizky Okka Syahputra | A11.2020.13067 | Anorganik  |
-| Fajarudin Zakariya   | A11.2020.12483 | Organik    |
-| Bima Rakajati        | A11.2020.13088 | Flask      |
-| Enrico Zada          | A11.2020.12972 | Docker     |
+```
+AI-powered-smart-segregation
+│
+├── model
+├── static
+├── templates
+├── yolov5
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <https://github.com/meghakulkarni27/Ai-powered-waste-segregation/edit/main/README.md>
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python main.py
+```
+
+Open:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## How It Works
+
+1. Upload a waste image.
+2. The YOLOv5 model analyzes the image.
+3. The application classifies the waste.
+4. The processed image is displayed.
+5. A disposal recommendation is shown.
+
+---
+
+## Future Scope
+
+* Multi-category waste classification
+* Real-time webcam detection
+* Recycling information
+* Mobile application integration
+* Smart bin integration
+
+---
+
+## Developer
+
+**Megha Kulkarni**
+
+Master of Computer Applications (MCA)
+
+M.S. Ramaiah University of Applied Sciences
+
 
 ## 📙 Reference
 
